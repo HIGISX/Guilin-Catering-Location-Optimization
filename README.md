@@ -10,3 +10,7 @@ TouristAttractions4A与5A：桂林市4A级与5A级旅游景区数据
 IntegratedDemand：旅游与居民综合需求指数数据
 SolutionResult：三种不同优化求解方法的结果数据，用于对比选址优化效果
 SpaceAccessibility：空间可达性数据
+## 致谢
+
+本项目的核心算法部分得到了 [HiSpot](https://github.com/HIGISX/hispot) 库的支持。  
+感谢 HiSpot 为选址优化相关研究与实践提供的重要算法基础。
