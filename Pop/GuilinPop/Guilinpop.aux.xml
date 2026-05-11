@@ -1,0 +1,21 @@
+<PAMDataset>
+  <SRS dataAxisToSRSAxisMapping="2,1,3">PROJCS["Albers_Conic_Equal_Area",GEOGCS["GCS_Krassovsky_1942",DATUM["unknown",SPHEROID["krass",6378245.0,298.3]],PRIMEM["Greenwich",0.0,AUTHORITY["EPSG","8901"]],UNIT["Degree",0.0174532925199433,AUTHORITY["EPSG","9102"]]],PROJECTION["Albers_Conic_Equal_Area",AUTHORITY["Esri","43007"]],PARAMETER["false_easting",0.0,AUTHORITY["Esri","100001"]],PARAMETER["false_northing",0.0,AUTHORITY["Esri","100002"]],PARAMETER["longitude_of_center",105.0,AUTHORITY["Esri","100010"]],PARAMETER["standard_parallel_1",25.0,AUTHORITY["Esri","100025"]],PARAMETER["standard_parallel_2",47.0,AUTHORITY["Esri","100026"]],PARAMETER["latitude_of_center",0.0,AUTHORITY["Esri","100021"]],UNIT["Meter",1.0,AUTHORITY["EPSG","9001"]]]</SRS>
+  <PAMRasterBand band="1">
+    <Description>Guilinpop</Description>
+    <Histograms>
+      <HistItem>
+        <HistMin>0</HistMin>
+        <HistMax>1002</HistMax>
+        <BucketCount>256</BucketCount>
+        <IncludeOutOfRange>1</IncludeOutOfRange>
+        <Approximate>0</Approximate>
+        <HistCounts>2577259|52280|31761|26865|19970|14230|9497|6511|4268|2934|2126|1497|1185|945|569|751|599|548|491|429|405|344|375|336|335|302|280|251|199|215|186|201|222|210|175|194|165|175|167|154|173|144|108|126|131|170|132|137|128|146|114|120|132|131|109|121|83|114|102|133|96|104|101|96|95|108|84|119|109|95|69|112|108|81|84|82|88|77|85|79|70|64|70|69|38|57|55|41|50|52|49|59|32|50|32|32|39|25|29|19|20|18|17|11|19|16|18|14|8|11|10|5|7|5|5|2|9|0|4|3|1|5|5|4|2|1|3|4|2|1|6|1|3|2|3|0|5|0|1|0|0|1|1|0|0|1|1|1|0|5|1|1|0|1|1|1|2|0|0|0|0|0|0|1|0|0|1|0|0|0|0|0|0|0|1|1|0|0|0|0|0|0|0|1|0|0|0|0|0|0|0|0|0|0|0|0|0|0|1|0|0|1|0|0|0|1|0|0|0|0|0|0|0|0|1|0|0|0|0|0|0|0|0|1|0|0|0|0|0|0|0|0|0|0|0|1|1|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|1</HistCounts>
+      </HistItem>
+    </Histograms>
+    <Metadata>
+      <MDI key="STATISTICS_MEDIAN">nan</MDI>
+      <MDI key="STATISTICS_SKIPFACTORX">1</MDI>
+      <MDI key="STATISTICS_SKIPFACTORY">1</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>
